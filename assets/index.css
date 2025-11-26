@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Varela+Round&display=swap');
+ 
+*,
+*::before,
+*::after{
+ list-style-type: none;
+ text-decoration: none;
+ padding: 0px;
+ margin: 0px;
+ box-sizing: border-box;
+ font-family: "JetBrains Mono", monospace;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle, #1F2324, #000000);
+  color: white;
+}
+
+
+main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  margin-top: 320px;
+  width: 400px;
+  height: 200px;
+  background-color: #282B30;
+  border-radius: 10px;
+  box-shadow: #000000 0px 0px 30px 0px;
+}
+
+.card-tittle{
+  display: flex;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+
+.card-tittle img{
+  width: 60px;
+  height: 15px;
+}
+
+.card-tittle h6{
+  font-size: 18px;
+  margin-left: 45px;
+}
+
+.card .card-content{
+ display: flex;
+ background-color: #1E1F23;
+ width: 400px;
+ height: 141px;
+ border-bottom-left-radius: 10px;
+ border-bottom-right-radius: 10px;
+ font-size: 22px;
+ padding-left: 15px;
+ padding-top: 15px;
+ line-height: 30px;
+}
+
+.card-content h6#number{
+  padding-right: 15px;
+  color: gray;
+}
+
+.card-content h6#text-tittle{
+  color: rgb(253, 157, 132);
+  padding-right: 0px;
+}
+
+.card-content h6#text-content{
+ color: rgb(255, 231, 167);
+}
